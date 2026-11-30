@@ -4,6 +4,7 @@ export const skillCategories = {
     'Penetration Testing',
     'Vulnerability Assessment',
     'Network Security',
+    'Cloud Security',
     'Threat Management',
     'Web Application Security',
   ],
@@ -17,6 +18,17 @@ export const skillCategories = {
     'Alert Triage',
     'Network Traffic Analysis',
   ],
+  'Cloud & Infrastructure': [
+    'AWS',
+    'AWS IAM',
+    'EC2',
+    'S3',
+    'VPC',
+    'CloudWatch',
+    'Cloud Architecture',
+    'Security & Compliance',
+    'Terraform',
+  ],
   'Tools & Platforms': [
     'Burp Suite',
     'Nmap',
@@ -25,8 +37,6 @@ export const skillCategories = {
     'Virtual Machine (VM)',
     'Linux',
     'Git',
-    'AWS',
-    'Terraform',
   ],
   Languages: [
     'Python',
@@ -95,10 +105,10 @@ export const fallbackProjects = [
 
 export const certifications = [
   { name: 'Certified SOC Analyst (CSA)', issuer: 'EC-Council', certNo: 'ECC0143782569', link: null },
+  { name: 'AWS Certified Cloud Practitioner', issuer: 'Amazon Web Services (AWS)', link: 'https://www.credly.com/badges/c5912a3e-a8a5-4fb6-b8a8-962d5b4bb2c5/public_url' },
   { name: 'Certified Red Team Analyst', issuer: 'CyberWarFare Labs', link: 'https://labs.cyberwarfare.live/credential/achievement/69af2c4f22199ce903323117' },
   { name: 'Junior Cybersecurity Analyst Career Path', issuer: 'Cisco', link: 'https://www.credly.com/badges/4d550a54-9e66-45a9-a667-7eba1964c035/linked_in_profile' },
   { name: 'Ethical Hacker', issuer: 'Cisco', link: 'https://www.credly.com/badges/8450e451-6465-4cc2-b13c-ada59cd781a2/linked_in_profile' },
-  { name: 'The Web Developer Bootcamp 2025', issuer: 'Udemy', link: 'https://www.udemy.com/certificate/UC-be54063f-6e74-4b07-9032-3393e0c64d4e/' },
 ];
 
 export const githubUsername = 'TapasviMadhak';

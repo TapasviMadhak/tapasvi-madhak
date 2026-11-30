@@ -68,15 +68,15 @@ export default function Projects() {
                     </div>
                     <p className="flex-1 text-xs leading-relaxed text-ink-dim line-clamp-3">{project.text}</p>
                   </div>
-                  <div className="flex flex-wrap items-center justify-between gap-2 border-t border-ink-border px-4 py-3 sm:gap-3 sm:px-5">
-                    <span className="min-w-0 font-mono text-[10px] text-ink-muted">{project.tag}</span>
-                    <div className="flex shrink-0 items-center gap-4 whitespace-nowrap">
+                  <div className="flex items-center justify-between gap-2.5 border-t border-ink-border px-4 py-3 sm:px-5">
+                    <span className="min-w-0 truncate font-mono text-[10px] text-ink-muted">{project.tag}</span>
+                    <div className="flex shrink-0 items-center gap-3 whitespace-nowrap">
                       {project.demo && (
                         <a
                           href={project.demo}
                           target="_blank"
                           rel="noreferrer"
-                          className="flex items-center gap-1 whitespace-nowrap font-mono text-xs text-gr transition-colors hover:underline"
+                          className="flex items-center gap-1 whitespace-nowrap font-mono text-[11px] text-gr transition-colors hover:underline"
                         >
                           <ExternalLink size={11} /> live demo
                         </a>
@@ -85,7 +85,7 @@ export default function Projects() {
                         href={project.link}
                         target="_blank"
                         rel="noreferrer"
-                        className="flex items-center gap-1 whitespace-nowrap font-mono text-xs text-ink-muted transition-colors hover:text-gr"
+                        className="flex items-center gap-1 whitespace-nowrap font-mono text-[11px] text-ink-muted transition-colors hover:text-gr"
                       >
                         <ExternalLink size={11} /> view repo
                       </a>

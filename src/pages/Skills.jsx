@@ -31,19 +31,28 @@ export default function Skills() {
             <p className="mb-4 font-mono text-xs uppercase tracking-widest text-gr">Certifications</p>
             <div className="space-y-2">
               {certifications.map((cert, i) => {
+                const isFeatured = Boolean(cert.featured || !cert.link);
                 const inner = (
                   <>
                     <div className="flex min-w-0 flex-col gap-0.5">
                       <span className="text-sm leading-snug text-ink-text">{cert.name}</span>
                       {cert.issuer && <span className="font-mono text-[10px] text-ink-muted">{cert.issuer}</span>}
                     </div>
-                    {cert.certNo ? (
-                      <span className="shrink-0 rounded border border-gr/20 px-1.5 py-0.5 font-mono text-[10px] text-gr/70">
-                        #{cert.certNo}
-                      </span>
-                    ) : cert.link ? (
-                      <ExternalLink size={14} className="shrink-0 text-ink-muted transition-colors group-hover:text-gr" />
-                    ) : null}
+                    <div className="flex shrink-0 items-center gap-2">
+                      {(cert.certNo || cert.badge) && (
+                        <span className="rounded border border-gr/20 px-1.5 py-0.5 font-mono text-[10px] text-gr/70">
+                          {cert.certNo ? `#${cert.certNo}` : cert.badge}
+                        </span>
+                      )}
+                      {cert.link && (
+                        <ExternalLink
+                          size={14}
+                          className={`shrink-0 transition-colors ${
+                            isFeatured ? 'text-gr/70 group-hover:text-gr' : 'text-ink-muted group-hover:text-gr'
+                          }`}
+                        />
+                      )}
+                    </div>
                   </>
                 );
 
@@ -56,7 +65,11 @@ export default function Skills() {
                     initial={{ opacity: 0, x: -6 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.25, delay: i * 0.04 }}
-                    className="group flex items-center justify-between gap-3 rounded-md border border-ink-border bg-ink-surface px-4 py-3 transition-colors duration-150 hover:border-[#22c55e]/30 hover:bg-ink-hover"
+                    className={`group flex items-center justify-between gap-3 rounded-md border bg-ink-surface px-4 py-3 transition-colors duration-150 hover:bg-ink-hover ${
+                      isFeatured
+                        ? 'border-gr/25 hover:border-gr/45'
+                        : 'border-ink-border hover:border-[#22c55e]/30'
+                    }`}
                   >
                     {inner}
                   </motion.a>

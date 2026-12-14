@@ -74,6 +74,13 @@ export const fallbackProjects = [
     stack: 'JavaScript',
   },
   {
+    title: 'enishi-os',
+    tag: 'Arch Linux / Hyprland Distro',
+    text: 'CachyOS-based Linux distribution featuring a custom Hyprland desktop, custom studio and settings apps, dynamic wallpaper theming, one-key Gaming mode, and a Calamares ISO installer.',
+    link: 'https://github.com/TapasviMadhak/enishi-os',
+    stack: 'Shell',
+  },
+  {
     title: 'hiro',
     tag: 'AI Coding Assistant',
     text: 'Terminal AI coding assistant with multiple model providers, MCP integrations, code context tools, and commands for security testing workflows.',

@@ -58,6 +58,14 @@ export const skillCategories = {
 
 export const fallbackProjects = [
   {
+    title: 'enishi-os',
+    tag: 'Arch Linux / Hyprland Distro',
+    text: 'CachyOS-based Linux distribution featuring a custom Hyprland desktop, custom studio and settings apps, dynamic wallpaper theming, one-key Gaming mode, and a Calamares ISO installer.',
+    link: 'https://github.com/TapasviMadhak/enishi-os',
+    demo: 'https://enishi.tapasvimadhak.works',
+    stack: 'Shell',
+  },
+  {
     title: 'HoneyTrace',
     tag: 'Honeypot & Threat Intelligence',
     text: 'AWS-hosted SSH honeypot that captures attack activity, enriches IP addresses with AbuseIPDB and GreyNoise, and visualizes threats in a live analyst dashboard.',
@@ -66,19 +74,19 @@ export const fallbackProjects = [
     stack: 'TypeScript',
   },
   {
+    title: 'overpaws',
+    tag: 'Linux Desktop Pixel Pets',
+    text: 'Tiny pixel pets that live over your apps: a German Shepherd, a cat and a capybara for any Linux desktop (Wayland & X11).',
+    link: 'https://github.com/TapasviMadhak/overpaws',
+    stack: 'Python',
+  },
+  {
     title: 'BugForge-Hub',
     tag: 'Web Pentest Checklist',
     text: 'Browser-based web penetration testing checklist with categorized tasks, tool references, and progress saved locally between sessions.',
     link: 'https://github.com/TapasviMadhak/BugForge-Hub',
     demo: 'https://bugforge.tapasvimadhak.works/',
     stack: 'JavaScript',
-  },
-  {
-    title: 'enishi-os',
-    tag: 'Arch Linux / Hyprland Distro',
-    text: 'CachyOS-based Linux distribution featuring a custom Hyprland desktop, custom studio and settings apps, dynamic wallpaper theming, one-key Gaming mode, and a Calamares ISO installer.',
-    link: 'https://github.com/TapasviMadhak/enishi-os',
-    stack: 'Shell',
   },
   {
     title: 'hiro',

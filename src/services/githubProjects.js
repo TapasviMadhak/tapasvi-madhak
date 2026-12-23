@@ -131,8 +131,8 @@ export const fetchLiveGithubProjects = async (username, fallbackProjects) => {
     })
   );
 
-  // Pin HoneyTrace first, BugForge-Hub second
-  const pinOrder = ['HoneyTrace', 'BugForge-Hub'];
+  // Pin enishi-os first, HoneyTrace second, overpaws third, BugForge-Hub fourth
+  const pinOrder = ['enishi-os', 'HoneyTrace', 'overpaws', 'BugForge-Hub'];
   projects.sort((a, b) => {
     const ai = pinOrder.indexOf(a.title);
     const bi = pinOrder.indexOf(b.title);
